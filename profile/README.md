@@ -1,14 +1,8 @@
-This is a refined, high-level **GitHub Organization README** that focuses purely on vision, product philosophy, and the "Musafir" brand identity, without disclosing the underlying tech stack or team links.
-
----
-
 # 🌍 Musafir | Your Journey, Our Tribe.
 
 > **Musafir** (n. مُسافِر) — *The seeker, the wanderer, the guest of the world.*
 
 Musafir is a unified travel and social experience platform designed to bridge the gap between digital interaction and real-world exploration. We are transforming travel from a fragmented logistical task into a seamless community-centric journey.
-
----
 
 ## 🚀 The Vision
 In an era of increasing digital isolation, **Musafir** acts as a catalyst for human connection. While traditional travel platforms solve for *where* to stay and *how* to go, we solve for **who** to be with. 
@@ -30,12 +24,8 @@ Musafir is built on a "Modern Heritage" aesthetic—balancing simplicity with de
 ## 🛡️ Safety & Trust
 We believe that adventure requires a foundation of security. Musafir is engineered with privacy-first principles, ensuring that every user has total control over their digital footprint while engaging with the physical world. Our verification mechanisms are designed to foster a community built on accountability and mutual respect.
 
----
-
 ## 📖 Research & Philosophy
 Our platform is the result of extensive study into the **Experience Economy** and the sociological shifts in modern travel. We are not just building an app; we are architecting a new way to experience the world.
 
 *"Safar khubsurat hai manzil se bhi."*  
 *(The journey is more beautiful than the destination.)*
-
----
